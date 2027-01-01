@@ -26,7 +26,7 @@ Use the public URLs for the [light](marks/buzz-server-lockup.svg) and [dark](mar
 </picture>
 ```
 
-Keep the public paths stable. For a logo that must work offline in a build, vendor the exact file with its source revision. Stacksmith embeds the [dark logo](marks/stacksmith-lockup-on-dark.svg) for Portainer.
+Keep the public paths stable. Stacksmith embeds the [dark logo](marks/stacksmith-lockup-on-dark.svg) for Portainer so it works offline. See [how to check the embedded copy](stacksmith/README.md#portainer).
 
 ## The covers
 

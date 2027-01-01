@@ -1,6 +1,6 @@
 # Stacksmith artwork
 
-Use the [horizontal logo and standard icons](../README.md#product-logos) in most places. The [dusk cover](../covers/stacksmith.jpg) is the social preview.
+Use the [horizontal logo and standard icons](../README.md#product-logos) in most places. For the social preview, use the [dusk cover](../covers/stacksmith.jpg). It replaces the [original card](https://github.com/j2-ms/stacksmith/blob/a859e45d4df3b37d3bd4e70a4ac63f02cf5e4613/assets/brand/social/social-preview.png).
 
 ## Other sizes and shapes
 
@@ -16,9 +16,11 @@ Use the [horizontal logo and standard icons](../README.md#product-logos) in most
 
 Three slabs make up the anvil. On the 64-unit grid each slab is 10 units high with a 4-unit gap. The horn tapers over 14 units. The heel has a 5-unit radius.
 
-Center a standalone or stacked mark on the middle slab. In the horizontal logo the gap from the heel to the name is 30% of the mark’s width. Leave one slab height of clear space around the logo. Keep the original colors and proportions.
+Center a standalone or stacked mark on the middle slab. In the horizontal logo the gap from the heel to the name is 30% of the mark’s width. Leave one slab height of clear space around the logo.
 
-Use the full logo at 80 px wide or larger. For a symbol below 24 px, use the [16 px browser artwork](../marks/stacksmith-favicon.svg). Its edges align with the pixel grid.
+Use the full logo at least 80 px wide and the anvil alone at least 16 px wide. From 16 through 23 px, use the [browser artwork](../marks/stacksmith-favicon.svg). Its edges align with the pixel grid.
+
+Keep the supplied colors and proportions. Don’t recolor individual slabs, rotate the mark, add effects or set the wordmark in another typeface.
 
 ## Design tokens
 
@@ -30,4 +32,15 @@ The CSS defines light and dark colors for the surface, text, border and accent. 
 - **Typography.** Use Space Grotesk for headings, Inter for body text and JetBrains Mono for commands and labels. The JSON file lists sizes, line heights and weights.
 - **Spacing.** Use a 4 px grid and 44 px controls. Corner radii are 3 px for inputs, 6 px for buttons and 10 px for panels. Reserve pill shapes for status.
 
-The [original files](https://github.com/j2-ms/stacksmith/tree/a859e45d4df3b37d3bd4e70a4ac63f02cf5e4613/assets/brand) include the retired social card. The logo embedded in Portainer is maintained with [Stacksmith’s build](https://github.com/j2-ms/stacksmith/blob/main/brand.go).
+## Portainer
+
+[Stacksmith’s build](https://github.com/j2-ms/stacksmith/blob/main/brand.go) embeds one copy of the dark logo. To compare the two committed files, run these commands from this repository’s root with Stacksmith checked out alongside it.
+
+```sh
+git rev-parse HEAD:marks/stacksmith-lockup-on-dark.svg
+git -C ../stacksmith rev-parse HEAD:assets/brand/logo/stacksmith-lockup-on-dark.svg
+```
+
+Matching Git blob IDs mean the files are identical. If they differ, replace the first `HEAD` with the brand revision recorded in [Stacksmith’s Portainer notes](https://github.com/j2-ms/stacksmith/blob/main/assets/brand/README.md) and compare again. A match there means Stacksmith still uses the recorded version.
+
+For an update, copy the approved SVG unchanged, record its brand revision in those notes and check the sidebar and sign-in views. The notes also explain what happens to the service checksum if you replace the mounted logo on an existing host.
