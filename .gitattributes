@@ -1,0 +1,2 @@
+# Keep SVG source bytes consistent across checkouts.
+*.svg text eol=lf
