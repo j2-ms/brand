@@ -8,7 +8,7 @@ The file is a copy of the [original website artwork](https://github.com/j2-ms/ww
 
 ## The two products
 
-The [Stacksmith artwork](https://github.com/j2-ms/stacksmith/tree/a859e45d4df3b37d3bd4e70a4ac63f02cf5e4613/assets/brand) sets the proportions. The Stacksmith files here are unchanged copies with product names added to the icon filenames. The Buzz Server symbol and lettering were drawn to sit alongside them.
+The [original Stacksmith artwork](https://github.com/j2-ms/stacksmith/tree/a859e45d4df3b37d3bd4e70a4ac63f02cf5e4613/assets/brand) sets the proportions. The Stacksmith logos, icons and [design tokens](stacksmith/README.md) retain their original contents. The icon filenames include the product name. The Buzz Server symbol and lettering were drawn to sit alongside them.
 
 - On the 64-unit grid, each speech bubble has a 38 × 15 body with a 5-unit radius at the top right. Each tail runs 14 units across and 10 down. Leave four units between messages.
 - The orange face and the first message use Ember `#F2610F`. The remaining shapes and lettering use Iron `#16191F` on light surfaces or `#F6F7F9` on dark ones.
@@ -17,18 +17,20 @@ The [Stacksmith artwork](https://github.com/j2-ms/stacksmith/tree/a859e45d4df3b3
 
 ### Light and dark themes in a README
 
-Copy the two full logos for your product into the same folder. This example assumes the [light](marks/buzz-server-lockup.svg) and [dark](marks/buzz-server-lockup-on-dark.svg) files are in `marks/` next to your README.
+Use the public URLs for the [light](marks/buzz-server-lockup.svg) and [dark](marks/buzz-server-lockup-on-dark.svg) versions. This example goes directly above a heading that already says “Buzz Server”.
 
 ```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="marks/buzz-server-lockup-on-dark.svg">
-  <img alt="Buzz Server" src="marks/buzz-server-lockup.svg" height="56">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/j2-ms/brand/main/marks/buzz-server-lockup-on-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/j2-ms/brand/main/marks/buzz-server-lockup.svg" height="56">
 </picture>
 ```
 
+Keep the public paths stable. Stacksmith embeds the [dark logo](marks/stacksmith-lockup-on-dark.svg) for Portainer so it works offline. See [how to check the embedded copy](stacksmith/README.md#portainer).
+
 ## The covers
 
-The ginger cat, desk and village come from the [j2.ms GitHub profile illustration](https://github.com/j2-ms/.github/blob/08af6c95b0cbee761ff11146e261b373692cede4/profile/assets/night-shift.jpg). OpenAI ImageGen produced [dusk](art/dusk.png) from that scene and [midnight](art/midnight.png) from both references. The logos and text were added separately.
+The ginger cat, desk and village come from the [profile banner](art/night-shift.jpg), [first published on the j2.ms GitHub profile](https://github.com/j2-ms/.github/blob/08af6c95b0cbee761ff11146e261b373692cede4/profile/assets/night-shift.jpg). OpenAI ImageGen produced [dusk](art/dusk.png) from that scene and [midnight](art/midnight.png) from both references. The logos and text were added separately.
 
 To lay out either cover, fit the entire 1774 × 887 illustration to a 1280 × 640 canvas. Measure from the top left in pixels.
 
