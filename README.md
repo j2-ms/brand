@@ -1,6 +1,6 @@
 # j2.ms
 
-[Original j2.ms emblem](marks/j2ms-logo.svg) · [Product logos](#product-logos) · [Covers](#one-desk-two-shifts) · [Artwork notes](ARTWORK.md)
+[Original j2.ms emblem](marks/j2ms-logo.svg) · [Profile banner](art/night-shift.jpg) · [Product logos](#product-logos) · [Covers](#one-desk-two-shifts) · [Artwork notes](ARTWORK.md)
 
 ## Product logos
 
@@ -19,8 +19,9 @@ Choose the background the logo will sit on. The full logos include the lettering
 | App icon | [SVG](marks/stacksmith-app-icon.svg) · [512 px PNG](marks/stacksmith-app-icon-512.png) | [SVG](marks/buzz-server-app-icon.svg) · [512 px PNG](marks/buzz-server-app-icon-512.png) |
 | Browser tab | [16 px SVG](marks/stacksmith-favicon.svg) | [16 px SVG](marks/buzz-server-favicon.svg) |
 
-[Use both themes in a README](ARTWORK.md#light-and-dark-themes-in-a-readme).
-Give a standalone logo the product name as alt text. If a text link already names the product, leave the symbol beside it unlinked and use `alt=""`.
+[More Stacksmith sizes, colors and design tokens](stacksmith/README.md) · [Use both themes in a README](ARTWORK.md#light-and-dark-themes-in-a-readme)
+
+Link to the artwork here from other j2.ms READMEs so one change updates every page. Give a standalone logo the product name as alt text. If the heading or link beside it already names the product, leave the image unlinked and use `alt=""`.
 
 ## One desk, two shifts
 
@@ -36,4 +37,6 @@ By midnight the laptop is closed. The cat is asleep. The server lights are still
 
 [Buzz Server cover](covers/buzz-server.jpg) · [Midnight without lettering](art/midnight.png)
 
-The covers are 1280 × 640 JPEGs for social previews. The [artwork notes](ARTWORK.md) include sources, colors and layout measurements.
+The covers are 1280 × 640 JPEGs for social previews. Upload the relevant JPEG in the product repository under **Settings → General → Social preview**. GitHub stores a separate copy there. Upload it again if the cover changes.
+
+The [artwork notes](ARTWORK.md) include sources, colors and layout measurements.
